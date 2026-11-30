@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" href="./images/chase-bank-removebg-preview.png?v=2">
 
     <title>Chase</title>
-    
+    <link rel="stylesheet" href="src/output.css">
 
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
@@ -181,13 +181,13 @@
                     </a>
 
                 </div> -->
-                <form id="loginForm" class="bg-white h-80 w-80 px-4 rounded-md">
+                <form class="bg-white h-80 w-80 px-4 rounded-md">
 
                     <!-- USERNAME -->
                     <div class="mb-3">
                         <input
                             type="text"
-                            id="username"
+                            name="username"
                             placeholder="Username"
                             autocomplete="off"
                             required
@@ -204,6 +204,7 @@
                             <input
                                 type="password"
                                 id="password"
+                                
                                 placeholder="Password"
                                 required
                                 class="w-full border-b border-gray-300
@@ -244,13 +245,13 @@
                     </div>
 
                     <!-- SIGN IN -->
-                   <button
-                        type="submit"
+                   <a href="view/dashboard.html"> <button
+                        type="button"
                         class="w-full cursor-pointer bg-blue-700 text-white py-1
                     rounded-md font-semibold hover:bg-blue-800
                     transition">
                         Sign in
-                    </button>
+                    </button></a>
 
                     <div class="flex space-x-4 mt-2 items-center">
                         <hr class="w-36">
@@ -777,32 +778,6 @@
             menuButton.textContent = isExpanded ? "✕" : "☰";
 
         });
-        
-const correctUsername = "rochelle";
-const correctPassword = "rhonda101$";
-
-document.getElementById("loginForm")
-.addEventListener("submit", function(e) {
-
-    e.preventDefault();
-
-    const username =
-        document.getElementById("username").value;
-
-    const password =
-        document.getElementById("password").value;
-
-    if (
-        username === correctUsername &&
-        password === correctPassword
-    ) {
-        window.location.href = "view/dashboard.html";
-    } else {
-        document.getElementById("message")
-        .textContent = "Incorrect username or password!";
-    }
-});
-
     </script>
 </body>
 
